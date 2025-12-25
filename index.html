@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Product View</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>3D Product Showcase</h1>
+        <p class="subtitle">Hover over products to see 3D rotation</p>
+        
+        <div class="products-grid">
+            <!-- Product 1: Nikon D90 Camera -->
+            <div class="product-wrapper" data-product="1">
+                <div class="product-card">
+                    <div class="product-badge new">NEW</div>
+                    <div class="product-3d">
+                        <div class="product-front">
+                            <div class="product-image-wrapper">
+                                <img src="images/camera.jpg" alt="Nikon D90 DSLR Camera" class="product-image">
+                                <div class="zoom-indicator">🔍 Hover to zoom</div>
+                            </div>
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="stars">★★★★★</span>
+                                    <span class="rating-text">4.8 (120 reviews)</span>
+                                </div>
+                                <h3>Nikon D90</h3>
+                                <div class="price-container">
+                                    <p class="price">$899</p>
+                                    <p class="old-price">$1,099</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-back">
+                            <div class="product-specs">
+                                <h4>Camera Specifications</h4>
+                                <ul>
+                                    <li>12.3 MP DX-format CMOS Sensor</li>
+                                    <li>VR Zoom Lens Included</li>
+                                    <li>3.0" LCD Monitor</li>
+                                    <li>HD Video Recording</li>
+                                    <li>Professional DSLR Quality</li>
+                                </ul>
+                                <button class="view-details-btn">View Full Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="add-to-cart-btn external-btn">Add to Cart</button>
+            </div>
+
+            <!-- Product 2: Motorola Smartphone -->
+            <div class="product-wrapper" data-product="2">
+                <div class="product-card">
+                    <div class="product-badge sale">SALE</div>
+                    <div class="product-3d">
+                        <div class="product-front">
+                            <div class="product-image-wrapper">
+                                <img src="images/phone.jpg" alt="Motorola Smartphone" class="product-image">
+                                <div class="zoom-indicator">🔍 Hover to zoom</div>
+                            </div>
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="stars">★★★★☆</span>
+                                    <span class="rating-text">4.6 (89 reviews)</span>
+                                </div>
+                                <h3>Motorola Edge</h3>
+                                <div class="price-container">
+                                    <p class="price">$599</p>
+                                    <p class="old-price">$749</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-back">
+                            <div class="product-specs">
+                                <h4>Phone Specifications</h4>
+                                <ul>
+                                    <li>50MP OIS Camera System</li>
+                                    <li>Ultra Pixel Technology</li>
+                                    <li>Large AMOLED Display</li>
+                                    <li>Premium Green Finish</li>
+                                    <li>Long Battery Life</li>
+                                </ul>
+                                <button class="view-details-btn">View Full Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="add-to-cart-btn external-btn">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
